@@ -77,6 +77,7 @@ Made with Electron.
 - [Light Table](https://github.com/LightTable/LightTable) - Code editor with instant feedback.
 - [Google Play Music Desktop Player](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-) - Unofficial Google Play Music app.
 - [Chrome DevTools](https://github.com/auchenberg/chrome-devtools-app) - Chrome DevTools packaged as an app.
+- [Claude Agent Teams UI](https://github.com/777genius/claude_agent_teams_ui) - Manage AI agent teams with a kanban board, code review diffs, and real-time task tracking.
 - [Proton](https://github.com/steventhanna/proton) - Markdown editor with live preview.
 - [Hawkpass](https://github.com/kalpetros/hawkpass) - Password generator.
 - [Boostnote](https://github.com/BoostIO/Boostnote) - Markdown note & code snippet app for developers.
